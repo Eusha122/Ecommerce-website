@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+
+.group202 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 1486px;
+  height: 2093px;
+
+  .landingPage1 {
+    margin-top: 365px;
+    width: 820px;
+    height: 1728px;
+    background-image: url(../image/mj3eeqa6-6t3y7f3.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    filter: drop-shadow(0px -303px 85px #3fa8e900)
+      drop-shadow(0px -194px 78px #3fa8e900)
+      drop-shadow(0px -109px 66px #3fa8e903)
+      drop-shadow(0px -49px 49px #3fa8e905)
+      drop-shadow(0px -12px 27px #3fa8e905) drop-shadow(0px 0px 0px #3fa8e905);
+  }
+
+  .landingPage3 {
+    width: 600px;
+    height: 1267px;
+    background-image: url(../image/mj3eeqa6-6t3y7f3.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    filter: drop-shadow(0px 869px 243px #2974a300)
+      drop-shadow(0px 556px 222px #2974a303)
+      drop-shadow(0px 313px 188px #2974a308)
+      drop-shadow(0px 139px 139px #2974a30a)
+      drop-shadow(0px 35px 76px #2974a30d) drop-shadow(0px 0px 0px #2974a30d);
+  }
+}
